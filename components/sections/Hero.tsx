@@ -49,14 +49,13 @@ export function Hero() {
               className="space-y-4"
             >
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-heading font-bold text-foreground leading-tight">
-                AI Engineer building{' '}
-                <span className="text-gradient">multilingual, ethical AI</span>{' '}
-                systems
+                AI Engineer &{' '}
+                <span className="text-gradient">Full-Stack Developer</span>
               </h1>
               <p className="text-lg sm:text-xl text-text-secondary max-w-xl">
-                Specializing in large language models, vision-language systems, and
-                RAG pipelines. Creating practical AI solutions for Africa and
-                emerging markets.
+                Building AI systems, web platforms, and cross-platform mobile apps.
+                Specializing in LLMs, RAG pipelines, and practical AI solutions for
+                Africa and emerging markets.
               </p>
             </motion.div>
 

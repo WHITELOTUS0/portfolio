@@ -1,7 +1,8 @@
 'use client';
 
 import Link from 'next/link';
-import { Github, Linkedin, Twitter, Mail, Code2 } from 'lucide-react';
+import { Github, Linkedin, Twitter, Mail } from 'lucide-react';
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 
 const socialLinks = [
@@ -28,7 +29,13 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2 text-foreground">
-              <Code2 className="w-8 h-8 text-primary" />
+              <Image
+                src="/logo.svg"
+                alt="GS Logo"
+                width={40}
+                height={40}
+                className="rounded-lg"
+              />
               <span className="font-heading font-bold text-xl">Glorry Sibomana</span>
             </Link>
             <p className="text-text-secondary text-sm max-w-xs">

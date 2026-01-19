@@ -7,6 +7,8 @@ export interface Project {
   image: string;
   github?: string;
   demo?: string;
+  playStore?: string;
+  appStore?: string;
   featured: boolean;
   period: string;
   highlights: string[];
@@ -17,6 +19,34 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    id: 'tripesa-agent',
+    title: 'Tripesa Agent App',
+    shortDescription:
+      'Cross-platform mobile app for travel agents to manage bookings, payments, and customer interactions.',
+    fullDescription:
+      'Tripesa Agent App is a comprehensive cross-platform mobile application built with Flutter for travel agents operating within the Tripesa ecosystem. The app enables agents to manage tour packages, handle bookings, process payments, and communicate with customers. Features offline-first architecture, real-time notifications, and seamless integration with the web-based tour operator marketplace.',
+    tags: ['Flutter', 'Dart', 'Mobile', 'Firebase', 'REST API', 'Cross-Platform'],
+    image: '/projects/tripesa.jpg',
+    playStore: 'https://play.google.com/store/apps/details?id=com.tripesa.agent.app',
+    appStore: 'https://apps.apple.com/ug/app/tripesa-agent-app/id6752782104',
+    featured: true,
+    period: 'October 2024 – Present',
+    highlights: [
+      'Built cross-platform mobile app using Flutter for iOS and Android',
+      'Published on both Google Play Store and Apple App Store',
+      'Implemented offline-first architecture for unreliable network conditions',
+      'Integrated real-time push notifications for booking updates',
+      'Built secure payment processing and transaction management',
+      'Developed companion web marketplace for tour operators',
+    ],
+    techStack: [
+      { category: 'Mobile', items: ['Flutter', 'Dart', 'Provider', 'GetX'] },
+      { category: 'Backend', items: ['Python Django', 'REST API', 'PostgreSQL'] },
+      { category: 'Infrastructure', items: ['Firebase', 'AWS', 'Push Notifications'] },
+      { category: 'Web Platform', items: ['Next.js', 'TypeScript', 'TailwindCSS'] },
+    ],
+  },
   {
     id: 'mindbridge',
     title: 'MindBridge',

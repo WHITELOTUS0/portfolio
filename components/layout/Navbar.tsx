@@ -4,7 +4,8 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Sun, Moon, Code2 } from 'lucide-react';
+import { Menu, X, Sun, Moon } from 'lucide-react';
+import Image from 'next/image';
 import { useTheme } from 'next-themes';
 import { cn } from '@/lib/utils';
 
@@ -52,8 +53,14 @@ export function Navbar() {
             href="/"
             className="flex items-center gap-2 text-foreground hover:text-primary transition-colors"
           >
-            <Code2 className="w-8 h-8 text-primary" />
-            <span className="font-heading font-bold text-xl">Glorry</span>
+            <Image
+              src="/logo.svg"
+              alt="GS Logo"
+              width={40}
+              height={40}
+              className="rounded-lg"
+            />
+            <span className="font-heading font-bold text-xl hidden sm:inline">Glorry</span>
           </Link>
 
           {/* Desktop Navigation */}

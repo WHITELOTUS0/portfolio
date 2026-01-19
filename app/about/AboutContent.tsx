@@ -131,25 +131,37 @@ const skills = {
     'Prompt Engineering',
     'Evaluation Pipelines',
   ],
-  'Languages': ['Python', 'TypeScript', 'Java', 'SQL'],
-  'Frameworks': [
-    'LangChain',
-    'LangGraph',
-    'LlamaIndex',
-    'FastAPI',
-    'Django',
+  'Languages': ['Python', 'TypeScript', 'Dart', 'Java', 'SQL'],
+  'Web Frameworks': [
     'Next.js',
+    'React',
+    'Django',
+    'FastAPI',
     'Express',
     'NestJS',
   ],
+  'Mobile Development': [
+    'Flutter',
+    'React Native',
+    'iOS',
+    'Android',
+    'Firebase',
+    'App Store Publishing',
+  ],
+  'AI Frameworks': [
+    'LangChain',
+    'LangGraph',
+    'LlamaIndex',
+    'OpenAI API',
+    'Anthropic API',
+  ],
   'Cloud & DevOps': ['AWS', 'GCP', 'Azure', 'Docker', 'Terraform', 'CI/CD'],
   'Databases & Data': [
+    'PostgreSQL',
     'Pinecone',
     'Weaviate',
     'ChromaDB',
-    'PostgreSQL',
-    'Airflow',
-    'Dagster',
+    'Redis',
   ],
 };
 
@@ -200,26 +212,26 @@ export function AboutContent() {
             >
               <p className="text-primary font-mono text-sm">ABOUT ME</p>
               <h1 className="text-4xl sm:text-5xl font-heading font-bold text-foreground">
-                Building AI for{' '}
-                <span className="text-gradient">Social Impact</span>
+                AI Engineer &{' '}
+                <span className="text-gradient">Full-Stack Developer</span>
               </h1>
               <div className="space-y-4 text-text-secondary">
                 <p>
-                  I&apos;m Glorry Sibomana, an AI Engineer and researcher currently pursuing
-                  my Master&apos;s in Artificial Intelligence at Carnegie Mellon University, Africa.
-                  My work spans large language models, vision-language systems, and AI for
-                  social impact.
+                  I&apos;m Glorry Sibomana, an AI Engineer and Full-Stack Developer currently
+                  pursuing my Master&apos;s in Artificial Intelligence at Carnegie Mellon
+                  University, Africa. My work spans AI systems, web platforms, and
+                  cross-platform mobile applications.
                 </p>
                 <p>
-                  I emphasize building practical AI solutions for Africa and emerging
-                  markets, recognized by Google DeepMind and Cohere for contributions
-                  to low-resource language AI. Gold Prize winner at Cohere Expedition Aya
-                  and contributor to Google DeepMind Gemmaverse initiatives.
+                  I build end-to-end solutions from AI backends with LLMs and RAG pipelines,
+                  to web applications with Next.js and Django, to mobile apps with Flutter
+                  and React Native. Recognized by Google DeepMind and Cohere for contributions
+                  to multilingual AI research.
                 </p>
                 <p>
-                  Passionate about ethical AI, healthcare technology, and
-                  human-centered innovation. Focus on scalable, ethical, and high-impact
-                  AI systems.
+                  Gold Prize winner at Cohere Expedition Aya for building multilingual
+                  vision-language datasets. Passionate about practical AI solutions for
+                  Africa and emerging markets, ethical technology, and human-centered innovation.
                 </p>
               </div>
 

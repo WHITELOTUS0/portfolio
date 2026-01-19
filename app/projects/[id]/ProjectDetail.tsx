@@ -10,6 +10,7 @@ import {
   Calendar,
   CheckCircle2,
   Layers,
+  Smartphone,
 } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { AnimatedSection } from '@/components/ui/AnimatedSection';
@@ -84,6 +85,18 @@ export function ProjectDetail({ project }: ProjectDetailProps) {
                   <Button href={project.github} variant="outline" external>
                     <Github className="w-4 h-4" />
                     View Code
+                  </Button>
+                )}
+                {project.playStore && (
+                  <Button href={project.playStore} variant="outline" external>
+                    <Smartphone className="w-4 h-4" />
+                    Play Store
+                  </Button>
+                )}
+                {project.appStore && (
+                  <Button href={project.appStore} variant="outline" external>
+                    <Smartphone className="w-4 h-4" />
+                    App Store
                   </Button>
                 )}
               </div>

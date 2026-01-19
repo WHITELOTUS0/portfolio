@@ -1,45 +1,45 @@
 'use client';
 
-import { Brain, Database, Cloud, Eye, Languages, Cpu } from 'lucide-react';
+import { Brain, Globe, Smartphone, Cloud, Languages, Blocks } from 'lucide-react';
 import { AnimatedSection } from '@/components/ui/AnimatedSection';
 import { SkillCard } from '@/components/ui/SkillCard';
 
 const skills = [
   {
-    title: 'Large Language Models',
+    title: 'AI & Machine Learning',
     description:
-      'Fine-tuning and deploying LLMs including Gemma, Llama, and custom models for multilingual applications.',
+      'Building LLM applications, RAG pipelines, and vision-language models. Fine-tuning Gemma, Llama, and deploying production AI systems.',
     icon: Brain,
   },
   {
-    title: 'RAG Pipelines',
+    title: 'Full-Stack Web Development',
     description:
-      'Building retrieval-augmented generation systems that reduce hallucinations and ground AI in factual data.',
-    icon: Database,
+      'End-to-end web applications with Next.js, React, Django, and FastAPI. From responsive frontends to scalable backend APIs.',
+    icon: Globe,
   },
   {
-    title: 'Vision-Language Models',
+    title: 'Cross-Platform Mobile',
     description:
-      'Developing multimodal AI systems that understand both images and text for rich contextual understanding.',
-    icon: Eye,
+      'Native-quality mobile apps for iOS and Android using Flutter and React Native. Published apps on Play Store and App Store.',
+    icon: Smartphone,
   },
   {
-    title: 'Cloud & MLOps',
+    title: 'Multilingual AI Systems',
     description:
-      'Deploying scalable ML infrastructure on AWS, GCP, and Azure with proper CI/CD and monitoring.',
-    icon: Cloud,
-  },
-  {
-    title: 'Multilingual AI',
-    description:
-      'Creating AI solutions for low-resource African languages including Luganda, Kinyarwanda, and Swahili.',
+      'AI solutions for low-resource African languages including Luganda, Kinyarwanda, and Swahili. Gold Prize at Cohere Expedition Aya.',
     icon: Languages,
   },
   {
-    title: 'AI Safety & Evaluation',
+    title: 'Cloud & DevOps',
     description:
-      'Designing evaluation frameworks and safety mechanisms for responsible AI deployment.',
-    icon: Cpu,
+      'Deploying scalable infrastructure on AWS, GCP, and Azure with Docker, Terraform, and CI/CD pipelines.',
+    icon: Cloud,
+  },
+  {
+    title: 'AI Agents & Automation',
+    description:
+      'Building autonomous AI agents with LangChain, LangGraph, and LlamaIndex for complex workflows and decision support.',
+    icon: Blocks,
   },
 ];
 
@@ -53,8 +53,8 @@ export function Skills() {
             What I Do
           </h2>
           <p className="text-text-secondary max-w-2xl mx-auto">
-            Specializing in cutting-edge AI technologies with a focus on practical,
-            ethical implementations for real-world impact.
+            Building end-to-end solutions from AI systems and web platforms to mobile apps.
+            Focused on practical, scalable technology for real-world impact.
           </p>
         </AnimatedSection>
 
