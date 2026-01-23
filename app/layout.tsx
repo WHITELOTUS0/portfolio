@@ -60,7 +60,7 @@ export const metadata: Metadata = {
       'AI Engineer and Tech Entrepreneur building multilingual, ethical AI systems for Africa. Co-founder of Piaxis Tech, Founder of AI Studio Rwanda.',
     images: [
       {
-        url: '/og-image.png',
+        url: '/OG_image.png',
         width: 1200,
         height: 630,
         alt: 'Glorry Sibomana - AI Engineer & Tech Entrepreneur',
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
     title: 'Glorry Sibomana | AI Engineer & Tech Entrepreneur',
     description:
       'AI Engineer and Tech Entrepreneur building multilingual, ethical AI systems for Africa.',
-    images: ['/og-image.png'],
+    images: ['/OG_image.png'],
     creator: '@glorry_in_code',
   },
   robots: {

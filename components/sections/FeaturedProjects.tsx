@@ -12,7 +12,7 @@ const projects = [
     description:
       'Full-stack multimodal mental health platform combining mobile, web, chatbot, and VR therapy. Selected as Best Innovation Project at Makerere University.',
     tags: ['React Native', 'Next.js', 'Unity', 'AI Chatbot', 'VR'],
-    image: '/projects/mindbridge.jpg',
+    image: '/projects/mindbridge.png',
     href: '/projects/mindbridge',
     featured: true,
   },
@@ -21,7 +21,7 @@ const projects = [
     description:
       'Large-scale dataset representing African cultural contexts across 14 languages. Built automated data collection and captioning pipelines.',
     tags: ['Python', 'VLM', 'Data Engineering', 'Multimodal'],
-    image: '/projects/afri-aya.jpg',
+    image: '/projects/afri-aya.jpeg',
     href: '/projects/afri-aya',
   },
   {
@@ -29,7 +29,7 @@ const projects = [
     description:
       'Research on GAN and diffusion models for medical image augmentation. Achieved 87.02% test accuracy with FID 2.54.',
     tags: ['PyTorch', 'GANs', 'Diffusion', 'Medical AI'],
-    image: '/projects/pneumonia.jpg',
+    image: '/projects/pneumonia.png',
     href: '/projects/synthetic-pneumonia',
   },
   {
@@ -37,7 +37,7 @@ const projects = [
     description:
       'Benchmarking platform for real-time comparison of responses from multiple AI models with analytics for performance insights.',
     tags: ['Next.js', 'LLM APIs', 'Analytics', 'Full-Stack'],
-    image: '/projects/llm-wars.jpg',
+    image: '/projects/llm-wars.jpeg',
     href: '/projects/llm-wars',
   },
 ];
