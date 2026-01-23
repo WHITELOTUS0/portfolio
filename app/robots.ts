@@ -9,6 +9,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/api/', '/_next/', '/studio/'],
       },
     ],
-    sitemap: 'https://glorry.dev/sitemap.xml',
+    sitemap: 'https://www.glorrys.com/sitemap.xml',
+    host: 'https://www.glorrys.com',
   };
 }

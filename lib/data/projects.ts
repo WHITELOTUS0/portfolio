@@ -55,7 +55,7 @@ export const projects: Project[] = [
     fullDescription:
       'MindBridge is a comprehensive mental health platform that leverages multiple modalities to provide accessible mental health support. The system combines a mobile application, web platform, AI-powered chatbot, and VR therapy sessions to create a holistic approach to mental wellness. Selected as the Best Innovation Project at Makerere University and received external grants and funding.',
     tags: ['React Native', 'Next.js', 'Unity', 'AI Chatbot', 'VR', 'Node.js'],
-    image: '/projects/mindbridge.jpg',
+    image: '/projects/mindbridge.png',
     github: 'https://github.com/glorry/mindbridge',
     featured: true,
     period: 'August 2023 – June 2024',
@@ -82,7 +82,7 @@ export const projects: Project[] = [
     fullDescription:
       'A comprehensive research project exploring the use of generative models for medical image augmentation. The research compared GANs and diffusion models for generating synthetic chest X-rays to augment limited medical datasets. The diffusion model achieved FID 2.54 compared to GAN\'s 11.26, demonstrating superior image quality.',
     tags: ['PyTorch', 'GANs', 'Diffusion Models', 'Medical AI', 'Computer Vision'],
-    image: '/projects/pneumonia.jpg',
+    image: '/projects/pneumonia.png',
     github: 'https://github.com/glorry/synthetic-pneumonia',
     featured: true,
     period: 'September 2024 – December 2024',
@@ -108,7 +108,7 @@ export const projects: Project[] = [
     fullDescription:
       'Led the creation of a large-scale vision-language dataset representing African cultural contexts across 14 languages. The project involved building automated data collection and captioning pipelines using modern multimodal models, designing annotation tools, and coordinating human review to ensure data quality.',
     tags: ['Python', 'VLM', 'Data Engineering', 'Multimodal AI', 'African Languages'],
-    image: '/projects/afri-aya.jpg',
+    image: '/projects/afri-aya.jpeg',
     github: 'https://github.com/cohere-ai/afri-aya',
     featured: true,
     period: 'June 2024 – August 2024',
@@ -134,7 +134,7 @@ export const projects: Project[] = [
     fullDescription:
       'A full-stack benchmarking platform that enables real-time comparison of responses from multiple large language models. Users can compare model outputs side-by-side, vote on responses, and access analytics features to identify the best-performing models for specific tasks.',
     tags: ['Next.js', 'LLM APIs', 'Analytics', 'Full-Stack', 'TypeScript'],
-    image: '/projects/llm-wars.jpg',
+    image: '/projects/llm-wars.jpeg',
     demo: 'https://llmwars.io',
     github: 'https://github.com/unify-ai/llm-wars',
     featured: false,

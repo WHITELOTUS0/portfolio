@@ -4,7 +4,7 @@ import { postSlugsQuery } from '@/sanity/lib/queries';
 import { projects } from '@/lib/data/projects';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = 'https://glorry.dev';
+  const baseUrl = 'https://www.glorrys.com';
 
   // Static pages
   const staticPages: MetadataRoute.Sitemap = [

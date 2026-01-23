@@ -7,6 +7,9 @@ import {
   MapPin,
   Download,
   ExternalLink,
+  Rocket,
+  Building2,
+  Cpu,
 } from 'lucide-react';
 import Image from 'next/image';
 import { AnimatedSection } from '@/components/ui/AnimatedSection';
@@ -165,6 +168,27 @@ const skills = {
   ],
 };
 
+const ventures = [
+  {
+    name: 'Piaxis Tech LTD',
+    role: 'Co-founder',
+    location: 'Kampala, Uganda',
+    description:
+      'Fintech company building the Piaxis app - a comprehensive financial platform featuring peer-to-peer payments, online and in-store shopping, escrows, business CRMs, SACCOs management, and more. Launching soon.',
+    icon: Building2,
+    status: 'Launching Soon',
+  },
+  {
+    name: 'AI Studio Rwanda',
+    role: 'CEO & Founder',
+    location: 'Kigali, Rwanda',
+    description:
+      'AI research and development company focused on edge AI, AI for low-resource settings, and agentic AI systems. Building practical AI solutions tailored for African markets and infrastructure.',
+    icon: Cpu,
+    status: 'Active',
+  },
+];
+
 const achievements = [
   {
     title: 'Gold Prize - Cohere Expedition Aya',
@@ -213,25 +237,27 @@ export function AboutContent() {
               <p className="text-primary font-mono text-sm">ABOUT ME</p>
               <h1 className="text-4xl sm:text-5xl font-heading font-bold text-foreground">
                 AI Engineer &{' '}
-                <span className="text-gradient">Full-Stack Developer</span>
+                <span className="text-gradient">Tech Entrepreneur</span>
               </h1>
               <div className="space-y-4 text-text-secondary">
                 <p>
-                  I&apos;m Glorry Sibomana, an AI Engineer and Full-Stack Developer currently
+                  I&apos;m Glorry Sibomana, an AI Engineer and Tech Entrepreneur currently
                   pursuing my Master&apos;s in Artificial Intelligence at Carnegie Mellon
-                  University, Africa. My work spans AI systems, web platforms, and
-                  cross-platform mobile applications.
+                  University, Africa. My work spans AI systems, fintech platforms, and
+                  building companies that solve real problems in Africa.
+                </p>
+                <p>
+                  I&apos;m the Co-founder of <strong className="text-foreground">Piaxis Tech LTD</strong> in Uganda,
+                  a fintech company building the Piaxis app launching soon with peer-to-peer payments,
+                  online and in-store shopping, escrows, business CRMs, SACCOs management, and more.
+                  I&apos;m also the CEO and Founder of <strong className="text-foreground">AI Studio Rwanda</strong>,
+                  focused on edge AI, AI for low-resource settings, and agentic AI systems.
                 </p>
                 <p>
                   I build end-to-end solutions from AI backends with LLMs and RAG pipelines,
                   to web applications with Next.js and Django, to mobile apps with Flutter
                   and React Native. Recognized by Google DeepMind and Cohere for contributions
-                  to multilingual AI research.
-                </p>
-                <p>
-                  Gold Prize winner at Cohere Expedition Aya for building multilingual
-                  vision-language datasets. Passionate about practical AI solutions for
-                  Africa and emerging markets, ethical technology, and human-centered innovation.
+                  to multilingual AI research. Gold Prize winner at Cohere Expedition Aya.
                 </p>
               </div>
 
@@ -359,8 +385,56 @@ export function AboutContent() {
         </div>
       </section>
 
-      {/* Achievements */}
+      {/* Entrepreneurship */}
       <section className="py-20 bg-surface/50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <AnimatedSection className="text-center mb-16">
+            <p className="text-primary font-mono text-sm mb-4">VENTURES</p>
+            <h2 className="text-3xl sm:text-4xl font-heading font-bold text-foreground">
+              Entrepreneurship
+            </h2>
+            <p className="text-text-secondary max-w-2xl mx-auto mt-4">
+              Building companies that solve real problems in Africa through technology and AI.
+            </p>
+          </AnimatedSection>
+
+          <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            {ventures.map((venture, index) => (
+              <motion.div
+                key={venture.name}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.1 }}
+                className="p-6 rounded-2xl bg-background border border-dark-border hover:border-primary/50 transition-colors group"
+              >
+                <div className="flex items-start justify-between mb-4">
+                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-violet/20 to-cyan/20 flex items-center justify-center group-hover:scale-110 transition-transform">
+                    <venture.icon className="w-6 h-6 text-primary" />
+                  </div>
+                  <span className="px-3 py-1 text-xs font-mono rounded-full bg-primary/10 text-primary">
+                    {venture.status}
+                  </span>
+                </div>
+                <h3 className="text-xl font-heading font-semibold text-foreground mb-1">
+                  {venture.name}
+                </h3>
+                <p className="text-primary font-medium text-sm mb-2">{venture.role}</p>
+                <p className="text-text-secondary text-xs flex items-center gap-1 mb-4">
+                  <MapPin className="w-3 h-3" />
+                  {venture.location}
+                </p>
+                <p className="text-text-secondary text-sm">
+                  {venture.description}
+                </p>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Achievements */}
+      <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection className="text-center mb-16">
             <p className="text-primary font-mono text-sm mb-4">RECOGNITION</p>

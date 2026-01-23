@@ -24,15 +24,16 @@ const sora = Sora({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://glorry.dev'),
+  metadataBase: new URL('https://www.glorrys.com'),
   title: {
-    default: 'Glorry Sibomana | AI Engineer',
+    default: 'Glorry Sibomana | AI Engineer & Tech Entrepreneur',
     template: '%s | Glorry Sibomana',
   },
   description:
-    'AI Engineer specializing in large language models, vision-language systems, and retrieval-augmented generation. Building multilingual AI solutions for low-resource African languages.',
+    'AI Engineer and Tech Entrepreneur specializing in large language models, vision-language systems, and retrieval-augmented generation. Co-founder of Piaxis Tech, Founder of AI Studio Rwanda. Building multilingual AI solutions for Africa.',
   keywords: [
     'AI Engineer',
+    'Tech Entrepreneur',
     'Machine Learning',
     'LLM',
     'RAG',
@@ -40,33 +41,39 @@ export const metadata: Metadata = {
     'African Languages',
     'NLP',
     'Multilingual AI',
+    'Fintech',
+    'Edge AI',
+    'Agentic AI',
+    'Rwanda',
+    'Uganda',
+    'CMU Africa',
   ],
   authors: [{ name: 'Glorry Sibomana' }],
   creator: 'Glorry Sibomana',
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://glorry.dev',
+    url: 'https://www.glorrys.com',
     siteName: 'Glorry Sibomana',
-    title: 'Glorry Sibomana | AI Engineer',
+    title: 'Glorry Sibomana | AI Engineer & Tech Entrepreneur',
     description:
-      'AI Engineer building multilingual, ethical AI systems for Africa and beyond.',
+      'AI Engineer and Tech Entrepreneur building multilingual, ethical AI systems for Africa. Co-founder of Piaxis Tech, Founder of AI Studio Rwanda.',
     images: [
       {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Glorry Sibomana - AI Engineer',
+        alt: 'Glorry Sibomana - AI Engineer & Tech Entrepreneur',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Glorry Sibomana | AI Engineer',
+    title: 'Glorry Sibomana | AI Engineer & Tech Entrepreneur',
     description:
-      'AI Engineer building multilingual, ethical AI systems for Africa and beyond.',
+      'AI Engineer and Tech Entrepreneur building multilingual, ethical AI systems for Africa.',
     images: ['/og-image.png'],
-    creator: '@glorry',
+    creator: '@glorry_in_code',
   },
   robots: {
     index: true,
@@ -78,6 +85,12 @@ export const metadata: Metadata = {
       'max-image-preview': 'large',
       'max-snippet': -1,
     },
+  },
+  alternates: {
+    canonical: 'https://www.glorrys.com',
+  },
+  verification: {
+    google: 'XU8q29bFiz2MZAMMRrdhWUhALqZBkUVj-znz1FeNNik',
   },
 };
 

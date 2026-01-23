@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { ArrowRight, Download, Sparkles } from 'lucide-react';
+import { ArrowRight, Sparkles } from 'lucide-react';
 import Image from 'next/image';
 import { Button } from '@/components/ui/Button';
 
@@ -50,12 +50,12 @@ export function Hero() {
             >
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-heading font-bold text-foreground leading-tight">
                 AI Engineer &{' '}
-                <span className="text-gradient">Full-Stack Developer</span>
+                <span className="text-gradient">Tech Entrepreneur</span>
               </h1>
               <p className="text-lg sm:text-xl text-text-secondary max-w-xl">
-                Building AI systems, web platforms, and cross-platform mobile apps.
-                Specializing in LLMs, RAG pipelines, and practical AI solutions for
-                Africa and emerging markets.
+                Building AI systems, fintech platforms, and companies solving real problems
+                in Africa. Co-founder of Piaxis Tech, Founder of AI Studio Rwanda.
+                Specializing in LLMs, edge AI, and agentic systems.
               </p>
             </motion.div>
 
