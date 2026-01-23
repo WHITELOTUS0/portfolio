@@ -120,12 +120,15 @@ export function Hero() {
                   <div className="w-full h-full rounded-full bg-background" />
                 </motion.div>
 
-                {/* Profile image placeholder */}
-                <div className="absolute inset-3 rounded-full overflow-hidden bg-gradient-to-br from-violet/20 to-cyan/20 flex items-center justify-center">
-                  {/* Placeholder - will be replaced with actual image */}
-                  <div className="text-6xl font-heading font-bold text-gradient">
-                    GS
-                  </div>
+                {/* Profile image */}
+                <div className="absolute inset-3 rounded-full overflow-hidden">
+                  <Image
+                    src="/personal-images/IFS_5945-2.JPG"
+                    alt="Glorry Sibomana"
+                    fill
+                    className="object-cover"
+                    priority
+                  />
                 </div>
 
                 {/* Floating elements */}

@@ -2,11 +2,22 @@
 
 import { motion } from 'framer-motion';
 import { Mail, ArrowRight } from 'lucide-react';
+import Image from 'next/image';
 import { Button } from '@/components/ui/Button';
 
 export function CTA() {
   return (
     <section className="py-20 md:py-32 relative overflow-hidden">
+      {/* Background image */}
+      <div className="absolute inset-0">
+        <Image
+          src="/personal-images/IFS_5920-3.jpg"
+          alt=""
+          fill
+          className="object-cover opacity-[0.07]"
+        />
+      </div>
+
       {/* Background gradient */}
       <div className="absolute inset-0 bg-gradient-to-br from-violet/10 via-background to-cyan/10" />
 

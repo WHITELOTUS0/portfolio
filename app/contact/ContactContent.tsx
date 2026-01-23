@@ -13,6 +13,7 @@ import {
   Linkedin,
   Twitter,
 } from 'lucide-react';
+import Image from 'next/image';
 import { AnimatedSection } from '@/components/ui/AnimatedSection';
 import { Button } from '@/components/ui/Button';
 
@@ -338,11 +339,17 @@ export function ContactContent() {
       {/* Map / Location Banner */}
       <section className="py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="relative h-64 rounded-2xl overflow-hidden bg-surface border border-dark-border">
-            <div className="absolute inset-0 bg-gradient-to-br from-violet/5 to-cyan/5" />
+          <div className="relative h-80 rounded-2xl overflow-hidden bg-surface border border-dark-border">
+            <Image
+              src="/personal-images/IFS_5903-2.JPG"
+              alt="Glorry Sibomana"
+              fill
+              className="object-cover opacity-30"
+            />
+            <div className="absolute inset-0 bg-gradient-to-br from-violet/20 to-cyan/20" />
             <div className="absolute inset-0 flex items-center justify-center">
               <div className="text-center">
-                <div className="w-16 h-16 mx-auto rounded-full bg-primary/10 flex items-center justify-center mb-4">
+                <div className="w-16 h-16 mx-auto rounded-full bg-primary/10 backdrop-blur-sm flex items-center justify-center mb-4">
                   <MapPin className="w-8 h-8 text-primary" />
                 </div>
                 <p className="text-xl font-heading font-semibold text-foreground">

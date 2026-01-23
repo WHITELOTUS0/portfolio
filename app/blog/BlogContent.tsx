@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Search, Tag, FileText } from 'lucide-react';
+import Image from 'next/image';
 import { AnimatedSection } from '@/components/ui/AnimatedSection';
 import { BlogCard } from '@/components/ui/BlogCard';
 import { Post, Category } from '@/lib/types/blog';
@@ -35,6 +36,14 @@ export function BlogContent({ posts, categories }: BlogContentProps) {
     <div className="pt-24 pb-20">
       {/* Hero */}
       <section className="relative overflow-hidden">
+        <div className="absolute inset-0">
+          <Image
+            src="/personal-images/IFS_5945-3.jpg"
+            alt=""
+            fill
+            className="object-cover opacity-[0.05]"
+          />
+        </div>
         <div className="absolute inset-0 bg-grid noise-overlay" />
         <div className="gradient-orb w-96 h-96 bg-violet/20 -top-48 -left-48" />
         <div className="gradient-orb w-80 h-80 bg-cyan/15 top-20 -right-40" />

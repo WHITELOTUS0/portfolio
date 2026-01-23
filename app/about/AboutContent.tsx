@@ -264,10 +264,13 @@ export function AboutContent() {
             >
               <div className="relative w-72 h-72 sm:w-80 sm:h-80">
                 <div className="absolute inset-0 bg-gradient-to-br from-violet/30 to-cyan/30 rounded-3xl blur-2xl" />
-                <div className="relative w-full h-full rounded-3xl bg-surface border border-dark-border overflow-hidden flex items-center justify-center">
-                  <div className="text-7xl font-heading font-bold text-gradient">
-                    GS
-                  </div>
+                <div className="relative w-full h-full rounded-3xl bg-surface border border-dark-border overflow-hidden">
+                  <Image
+                    src="/personal-images/IFS_5920-2.JPG"
+                    alt="Glorry Sibomana"
+                    fill
+                    className="object-cover"
+                  />
                 </div>
               </div>
             </motion.div>
