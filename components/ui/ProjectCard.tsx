@@ -40,17 +40,22 @@ export function ProjectCard({
       )}
     >
       {/* Image */}
-      {image && (
-        <div className="relative h-48 md:h-56 overflow-hidden">
+      <div className="relative h-48 md:h-56 overflow-hidden bg-background">
+        {image ? (
           <Image
             src={image}
             alt={title}
             fill
             className="object-cover group-hover:scale-105 transition-transform duration-500"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/50 to-transparent" />
-        </div>
-      )}
+        ) : (
+          <div className="absolute inset-0 flex items-center justify-center">
+            <span className="font-heading font-bold text-5xl text-primary/20 select-none tracking-tight">
+              {title.slice(0, 2).toUpperCase()}
+            </span>
+          </div>
+        )}
+      </div>
 
       {/* Content */}
       <div className="p-6">

@@ -127,6 +127,35 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: 'sidemon',
+    title: 'sidemon',
+    shortDescription:
+      'Minimal drop-in monitoring for side projects — uptime, errors, and traffic in a single binary. No dashboards, no infrastructure.',
+    fullDescription:
+      'sidemon is an open-source CLI monitoring tool built for developers who want to know if their side project is down without setting up Prometheus, Grafana, or paying for SaaS monitoring. A single static Go binary that tracks HTTP uptime, tails log files for errors, and counts traffic — all stored in a local SQLite database. Run sidemon start in the background, check sidemon status any time. Ships with webhook and email alerting, a live terminal dashboard, and cross-platform binaries via GitHub Releases and Homebrew.',
+    tags: ['Go', 'CLI', 'SQLite', 'Open Source', 'DevTools', 'Monitoring'],
+    image: '/projects/sidemon.png',
+    github: 'https://github.com/WHITELOTUS0/sidemon',
+    featured: true,
+    period: 'April 2026',
+    highlights: [
+      'Single static binary — no runtime, no Docker, no external services required',
+      'Live terminal dashboard built with Bubbletea TUI framework',
+      'HTTP uptime monitoring with configurable intervals and expected status codes',
+      'Log file tailing with plain-text and JSON structured log support',
+      'Traffic monitoring via nginx/apache log parsing or built-in reverse proxy',
+      'Webhook (Slack/Discord) and SMTP email alerting with cooldown tracking',
+      'Cross-platform releases for macOS, Linux, and Windows via GoReleaser',
+      'Distributed via GitHub Releases, Homebrew tap, and go install',
+    ],
+    techStack: [
+      { category: 'Language', items: ['Go'] },
+      { category: 'Storage', items: ['SQLite (modernc — pure Go, no CGO)'] },
+      { category: 'CLI / TUI', items: ['Cobra', 'Bubbletea', 'Lipgloss'] },
+      { category: 'Distribution', items: ['GoReleaser', 'GitHub Actions', 'Homebrew'] },
+    ],
+  },
+  {
     id: 'llm-wars',
     title: 'LLM Wars Benchmarking Platform',
     shortDescription:
